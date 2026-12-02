@@ -16,7 +16,7 @@
 
 ## About
 
-A collection of Python and Django web applications built through the **Girl Do Code** Python Django program and other bootcamps. Each project solves a real everyday problem and shows a different side of full-stack development: data handling, user input, authentication and external data.
+A collection of Python and Django web applications built through the **Girl  Code** Python Django program and other bootcamps. Each project solves a real everyday problem and shows a different side of full-stack development: data handling, user input, authentication and external data.
 
 ---
 
