@@ -133,7 +133,7 @@ A collection of Python and Django web applications built through the **Girl Do C
 
 ## Background
 
-Built as part of the **Girl Do Code** Python Django program and related bootcamps.
+Built as part of the **Girl Code** Python Django program and related bootcamps.
 
 ---
 
