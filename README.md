@@ -121,43 +121,6 @@ A collection of Python and Django web applications built through the **Girl Do C
 
 ---
 
-## Getting Started
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/Didintle777/Girlcode_projects.git
-cd Girlcode_projects
-
-# 2. Create and activate a virtual environment
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-
-# 3. Install Django
-pip install django
-
-# 4. Run a project
-cd <project-folder>
-python manage.py migrate
-python manage.py runserver
-```
-
-Then open **http://127.0.0.1:8000** in your browser.
-
----
-
-## Planned Structure
-
-```
-Girlcode_projects/
-├── daily_brief/      # News app
-├── opinion_360/      # Voting system
-├── taskflow/         # To-do list
-├── climatewatch/     # Weather app
-└── README.md
-```
-
----
-
 ## Roadmap
 
 - [x] Plan and design the four apps
