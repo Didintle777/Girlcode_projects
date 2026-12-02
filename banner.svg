@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#052e16;#0c4a6e;#0f172a" dur="16s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#1d4ed8">
+        <animate attributeName="stop-color" values="#1d4ed8;#7c3aed;#16a34a;#0ea5e9;#1d4ed8" dur="16s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+
+  <!-- floating circles -->
+  <circle cx="120" cy="230" r="60" fill="#ffffff" opacity="0.06">
+    <animate attributeName="cy" values="230;200;230" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="70" r="80" fill="#ffffff" opacity="0.06">
+    <animate attributeName="cy" values="70;105;70" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="900" cy="250" r="40" fill="#ffffff" opacity="0.08">
+    <animate attributeName="cx" values="900;940;900" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="50" r="30" fill="#ffffff" opacity="0.08">
+    <animate attributeName="cx" values="300;260;300" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- title -->
+  <text x="600" y="130" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" fill="url(#title)" opacity="0">
+    Django Projects Portfolio
+    <animate attributeName="opacity" from="0" to="1" dur="1.5s" fill="freeze"/>
+    <animate attributeName="y" from="160" to="130" dur="1.5s" fill="freeze"/>
+  </text>
+
+  <!-- tagline -->
+  <text x="600" y="185" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#e0f2fe" opacity="0">
+    Built with Python &amp; Django
+    <animate attributeName="opacity" from="0" to="1" dur="1.5s" begin="1s" fill="freeze"/>
+  </text>
+
+  <!-- app names -->
+  <text x="600" y="245" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#bae6fd" opacity="0">
+    Daily Brief  •  Opinion 360  •  TaskFlow  •  ClimateWatch
+    <animate attributeName="opacity" from="0" to="1" dur="1.5s" begin="2s" fill="freeze"/>
+  </text>
+</svg>
